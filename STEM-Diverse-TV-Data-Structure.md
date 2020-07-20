@@ -1,4 +1,4 @@
-# Welcome to the STEM diverse TV backend wiki!
+# Frontend requirements:
 
 STEM Diverse TV is a backend project which provides informations for our frontend. Frontend build using Applicaster App Builder and it support 8 platforms:
 - Android mobile
