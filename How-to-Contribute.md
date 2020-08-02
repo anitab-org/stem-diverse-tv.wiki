@@ -28,11 +28,10 @@ You can find more about [Tech Stack here](https://github.com/anitab-org/stem-div
 
 You can test the backend for bugs. We have a set of [Quality Assurance Test Cases](https://github.com/anitab-org/stem-diverse-tv/wiki/Quality-Assurance) to help you with test the backend to lookup these bugs.
 
-**If you find any bug you can report** by creating an issue, using the **Bug report template**. Here's a nice [example of a Bug Report issue](https://github.com/anitab-org/stem-diverse-tv/issues/83). 
+**If you find any bug you can report** by creating an issue, using the **Bug report template**. Here's a nice [example of a Bug Report issue](https://github.com/anitab-org/stem-diverse-tv/issues/7). 
 These types of reports are very important because we can detect bugs in the backend and then create issues that fix these bugs. Also if you're not comfortable with the code you can just report a bugs you find, without having to suggest a solution on it, and thats a valuable contribution to the project.
 
-**Tools** you can use to do this:
-- Create disposable emails with https://temp-mail.org/ to create accounts and verify them, throught this temporary emails; 
+**Tools** you can use to do this: 
 - **Swagger UI** provided in root of the deployed server. You can check the deployed server link in the the README.md file of the project. You can learn more about [how to use Swagger here](https://github.com/anitab-org/stem-diverse-tv/wiki/Using-Swagger-UI).
 - [Postman](https://www.getpostman.com/) to make your HTTP requests to the backend without being limited by Swagger API. E.g.: With this you can see the results of not sending an authorization token, which with the Swagger UI you're not allowed to do it.
 
