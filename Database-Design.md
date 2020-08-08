@@ -54,3 +54,17 @@
 |ID   | unique id  |
 |CATEGORY_ID   | string  |
 |SECTION_ID   | string  |
+
+**USERS TABLE**
+|Key   |Type   |
+|---|---|
+|id | INTEGER | NOT | NULL|
+|name | VARCHAR(30)  | 
+|username | VARCHAR(30)  | 
+|email | VARCHAR(30)  | 
+|password_hash | VARCHAR(100)  | 
+|registration_date | FLOAT  | 
+|terms_and_conditions_checked | BOOLEAN  | 
+|is_admin | BOOLEAN  | 
+|is_email_verified | BOOLEAN  | 
+|email_verification_date | DATETIME |
