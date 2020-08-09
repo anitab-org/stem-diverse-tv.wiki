@@ -55,6 +55,7 @@
 |CATEGORY_ID   | string  |
 |SECTION_ID   | string  |
 
+
 **USERS TABLE**
 |Key   |Type   |
 |---|---|
@@ -63,8 +64,8 @@
 |username | VARCHAR(30)  | 
 |email | VARCHAR(30)  | 
 |password_hash | VARCHAR(100)  | 
-|registration_date | FLOAT  | 
+|registration_date | INT  | 
 |terms_and_conditions_checked | BOOLEAN  | 
-|is_admin | BOOLEAN  | 
+|access_rights | INT  | 
 |is_email_verified | BOOLEAN  | 
-|email_verification_date | DATETIME |
+|email_verification_date | INT |
