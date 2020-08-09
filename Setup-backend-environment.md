@@ -8,3 +8,7 @@ After this, execute:
 ```
 python run.py
 ```
+or
+```
+python3 run.py
+```
