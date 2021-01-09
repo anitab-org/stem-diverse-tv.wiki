@@ -11,6 +11,44 @@ STEM Diverse TV is a backend project which provides informations for our fronten
 - Roku
 
 ## Applicaster frontend require specific data structure to be provided by backend:
+`url` in `entry.content.src` is Base64 url to section.
+### Category structure:
+
+```
+{
+  "type": {
+    "value": "feed"
+  },
+  "title": "HOME",
+  "id": "HOMEId",
+  "entry": [
+    {
+      "type": {
+        "value": "feed"
+      },
+      "title": "HOME",
+      "id": "search",
+      "content": {
+        "type": "feed",
+        "src": "general-provider://fetchData?type=FEED_JSON&url=aHR0cHM6Ly9kbC5kcm9wYm94LmNvbS9zLzlpcWdscTFsbTJ5bzFhei9pbmxpbmVwbGF5ZXIuanNvbj9kbD0w"
+      }
+    },
+    {
+      "type": {
+        "value": "feed"
+      },
+      "title": "HOME2",
+      "id": "search2",
+      "content": {
+        "type": "feed",
+        "src": "general-provider://fetchData?type=FEED_JSON&url=aHR0cHM6Ly9kbC5kcm9wYm94LmNvbS9zL3hoc202cjl2NmVnc2M5dC9lbGJlX2ZlZWQuanNvbj9kbD0w"
+      }
+    }
+  ]
+}
+```
+
+### Section structure:
 ```
 {
   "type": { "value": "feed" },
