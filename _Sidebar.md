@@ -1,4 +1,4 @@
-# Mentorship Backend
+# STEM Diverse TV
 
 * [Home](https://github.com/anitab-org/stem-diverse-tv/wiki)
 * [Getting Started](Getting-Started)
